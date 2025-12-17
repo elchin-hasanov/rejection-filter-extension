@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Rejection Filter",
+  "version": "1.0",
+  "description": "Hides classic rejection email phrases and replaces them with something nicer.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.live.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
